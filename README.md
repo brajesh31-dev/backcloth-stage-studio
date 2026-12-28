@@ -96,6 +96,14 @@ The official [VOLUM listing on Framer Marketplace](https://www.framer.com/market
 
 No original source distribution license, registry package or release is granted or configured in this candidate. It is not an official Framer template or submission and is not licensed under that listing's terms.
 
+## Verified hosted preview
+
+The initial exact 46-path source snapshot ([7716373bac2ffabb70ea0f2b9b5082da9f8a6179](https://github.com/brajesh31-dev/backcloth-stage-studio/commit/7716373bac2ffabb70ea0f2b9b5082da9f8a6179)) passed the [Pages verification and deployment gate](https://github.com/brajesh31-dev/backcloth-stage-studio/actions/runs/52411003151) and [CodeQL gate](https://github.com/brajesh31-dev/backcloth-stage-studio/actions/runs/52411003180). [Open the fictional portfolio](https://brajesh31-dev.github.io/backcloth-stage-studio/) or [visit the stage study](https://brajesh31-dev.github.io/backcloth-stage-studio/lab.html).
+
+An independent live browser check opened the portfolio and the Study room. Ochre Passage began with Portal at rank 1 and offset/x −8. Viewpoint 7 gave Portal x6 and Wing x28; Portal offset20 gave x34. Assigning Portal rank3 swapped Wing into rank1, with visible sorted receipt and Portal x48/Wing x14. Undo returned Portal to rank1/x34. Hiding Portal left 3/4 planes visible while its rank and x34 remained in the receipt. Reset restored 4/4 visible, viewpoint0, Portal −8 and empty history. Salt Screen preset displayed Portal offset/x10 and Screen x−10. These figures are arbitrary illustrative graphic units, not physical dimensions or stage design.
+
+All four independently inspected security alert lists contained zero open alerts at the check. This is a snapshot of repository and software verification, not a guarantee of future security or functionality. The separate broad public direct exact-byte and deployed custom-404 audit was deferred due to the environment's access boundary; local exact-byte and hosted fixture results are distinct.
+
 ## Project guides
 
 - [Model and independent geometry](docs/MODEL.md)
