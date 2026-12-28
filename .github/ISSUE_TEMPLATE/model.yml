@@ -1,0 +1,14 @@
+name: Symbolic geometry discrepancy
+description: Report a bounded model or plane-order discrepancy
+body:
+  - type: textarea
+    attributes:
+      label: Fictional scene, plane, rank, offset and viewpoint
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Observed and independently expected result
+      description: Use graphic units only, not real stage/engineering data.
+    validations:
+      required: true
