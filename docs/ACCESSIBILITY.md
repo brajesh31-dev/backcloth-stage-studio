@@ -1,0 +1,11 @@
+# Accessibility
+
+Every page has a visible keyboard-focus treatment, skip link, semantic main region, a single primary heading, descriptive navigation labels and footer links. Cases and working plates have text alternatives describing their symbolic composition. The original favicon is decorative. Page headings and captions identify fictional art clearly. No autoplay, audio, automatic scroll effects, flashing or pointer-only reveal is used.
+
+The study room uses native select menus, a native checkbox and ordinary buttons with explicit visible labels. All inputs can be operated by keyboard, touch or mouse. The active plane selection is independent from geometry changes. Numeric choices are bounded menus rather than arbitrary text, and the Undo button is disabled until history exists. A status region announces scene, active plane and history depth. Reset semantics are shown adjacent to the buttons.
+
+The SVG has a descriptive accessible image name. Its exact geometry output is duplicated in a native table with column headers and row headers. Each plane's identity, rank, independent offset, view-induced shift, final translation and visibility are available as text; hidden planes retain a row so their position is not erased from accessibility context. Geometry is not interpreted from color alone. The table follows actual far-to-near painter order. No interaction requires dragging or an animation to understand the result.
+
+The CSS uses responsive min-width-zero grids and wraps the editorial heading without horizontal document overflow. At small widths the control panel sits beneath the stage and case/study cards are one column. Native touch targets have at least 44px minimum height for menus and buttons. The reduced-motion media override removes animations/transitions/smooth scroll if introduced by future edits. Graphic changes are discrete and immediate.
+
+The verification fixture covers 1280, 768, 390 and 320 widths with both motion settings, all portfolio pages, loaded artwork, real native keyboard viewpoint edits and touch checkbox activation, actual SVG order and transforms, table output, visibility, undo/reset, route errors, document overflow and no outside requests. Local model tests and hosted browser evidence are separate. No formal accessibility certification or unperformed screen-reader validation is claimed.
