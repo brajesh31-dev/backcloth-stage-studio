@@ -1,0 +1,16 @@
+name: Portfolio interface defect
+description: Report a reproducible local scene or route problem
+body:
+  - type: textarea
+    attributes:
+      label: Page and steps
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Expected and observed behavior
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Browser and viewport
