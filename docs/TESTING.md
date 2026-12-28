@@ -11,3 +11,23 @@ Each of the eight browser journeys visits home, work, all four scene pages, stud
 The Pages workflow uses full-SHA pinned actions, native tests and actual hosted existing Chrome before uploading only the static site directory. The deploy job receives Pages and identity-token permissions. The separate CodeQL workflow scans JavaScript/TypeScript and Actions. Its result and Pages' result need actual successful execution before any claim of hosted verification. No release workflow, publication to package registries, agency claim or template license acquisition is included.
 
 A local exact HTTP audit checks local bytes, not deployed file availability. The independently deferred wide public exact-byte or deployed 404 audit is not retried under the existing environment access boundary. If the local browser executable is unavailable, do not treat a prepared fixture as a completed actual browser run; wait for the hosted gate.
+
+
+## Initial hosted and independent live evidence
+
+The initial complete snapshot was 7716373bac2ffabb70ea0f2b9b5082da9f8a6179 with all 46 source paths verified against exact Git blob IDs. [Pages run 52411003151](https://github.com/brajesh31-dev/backcloth-stage-studio/actions/runs/52411003151) passed its configured native model tests, actual browser gate and deployment. The separate [CodeQL run 52411003180](https://github.com/brajesh31-dev/backcloth-stage-studio/actions/runs/52411003180) passed. Four actual alert lists had zero open alerts when independently examined. Main was the only branch, open pull requests and issues were zero, and the repository website/About, sixteen topics, Discussions and branch cleanup were confirmed.
+
+Independent browser verification opened the visible homepage and Stage study and exercised this sequence:
+
+| Step | Observed exact graphic receipt |
+| --- | --- |
+| Ochre initial | Portal rank1, offset −8, x −8 |
+| Viewpoint7 | Portal x6, Wing x28 |
+| Portal offset20 | Portal x34 |
+| Portal depth rank3 | Actual sorted receipt exchanges Wing to rank1; Portal x48, Wing x14 |
+| Undo | Portal rank1, x34 |
+| Hide Portal | 3/4 visible; hidden Portal retains rank1 and x34 |
+| Reset scene | 4/4 visible, viewpoint0, Portal x−8, zero history |
+| Salt Screen preset | Portal offset/x10; Screen x−10 |
+
+This independent live sequence is separate from the native geometry oracle and hosted responsive/motion fixture. All quantities are symbolic graphic units, not real distances or construction/lighting guidance. The initial local HTTP byte verification covered 27 static paths, root alias, local custom 404 and 14 unique version references, plus nine sitemap/canonical URLs and 11 parsed original SVGs. The separate broad direct public byte audit and deployed custom-404 check were explicitly deferred due to the environment access boundary; no result for them is asserted. The local exact HTTP and hosted fixture 404 evidence are not a substitute for that separate audit. Documentation-only follow-up commits trigger new hosted checks whose results must be verified independently. Runtime, artwork, tests and workflows remain byte-identical to the initial snapshot. No rights grant, package or release is implied.
