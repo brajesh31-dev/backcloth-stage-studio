@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="650" viewBox="0 0 1000 650">
+<defs><linearGradient id="room" x2="0" y2="1"><stop stop-color="#382e2a"/><stop offset="1" stop-color="#17181a"/></linearGradient><radialGradient id="light"><stop stop-color="#e8c997" stop-opacity=".88"/><stop offset="1" stop-color="#9b7547" stop-opacity=".05"/></radialGradient><pattern id="grain" width="7" height="7" patternUnits="userSpaceOnUse"><path d="M0 1h3m2 4h2" stroke="#fff" stroke-opacity=".08"/></pattern></defs>
+<rect width="1000" height="650" fill="url(#room)"/><path d="M0 550L500 420 1000 550V650H0Z" fill="#564138"/><ellipse cx="517" cy="429" rx="326" ry="104" fill="url(#light)"/>
+<path d="M166 80H844V460H166Z M323 179V460H674V179Q500 32 323 179Z" fill="#c49b6a" fill-rule="evenodd"/><path d="M213 101H787V450H213Z M365 212V450H630V212Q500 103 365 212Z" fill="#9a503b" fill-rule="evenodd"/>
+<path d="M0 0H156L270 650H0ZM1000 0H850L729 650H1000Z" fill="#252328"/>
+<path d="M338 460L200 650M662 460L800 650" stroke="#d9ac72" stroke-opacity=".35" stroke-width="3"/><rect width="1000" height="650" fill="url(#grain)"/><text x="35" y="610" font-family="monospace" font-size="14" fill="#d4b88c">BC / 01 — OCHRE PASSAGE</text>
+</svg>
