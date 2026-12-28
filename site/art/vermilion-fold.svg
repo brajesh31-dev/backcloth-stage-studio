@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="650" viewBox="0 0 1000 650">
+<defs><linearGradient id="velvet"><stop stop-color="#562d35"/><stop offset=".52" stop-color="#b9553d"/><stop offset="1" stop-color="#602c33"/></linearGradient><linearGradient id="fold"><stop stop-color="#e3b87f"/><stop offset="1" stop-color="#a96d43"/></linearGradient></defs>
+<rect width="1000" height="650" fill="#2c252a"/><rect x="88" y="54" width="824" height="483" fill="url(#velvet)"/>
+<path d="M128 80L360 150 230 535 88 537V80Z" fill="#763d36"/><path d="M336 110L562 64 690 534 400 534Z" fill="url(#fold)"/><path d="M600 64L847 122 748 534 690 534Z" fill="#e2b480"/><path d="M0 0H82L173 650H0ZM1000 0H919L844 650H1000Z" fill="#35272d"/>
+<g stroke="#522d33" stroke-opacity=".3" stroke-width="4"><path d="M367 123L448 534M402 112L475 534M443 105L501 534M491 93L530 534M530 81L561 534M640 73L715 534M686 85L735 534M738 97L756 534"/></g><path d="M85 539H915L1000 650H0Z" fill="#3b2c30"/>
+<text x="36" y="610" font-family="monospace" font-size="14" fill="#e1bd8b">BC / 04 — VERMILION FOLD</text>
+</svg>
